@@ -1,0 +1,50 @@
+{
+  "name": "dsh-deepsleep",
+  "version": "0.2.0",
+  "description": "独立的睡眠中枢（不强制依赖其他插件）：记录清醒/打盹/夜觉、自然醒、起床气、失眠与睡眠债。睡不睡、醒不醒由她自己决定；群聊不吵，私聊可叫；桌宠同步、feiyu-life、QQ 桥接都是可选配套，没有就自动降级。",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "test",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "cordis.patch.yml",
+    "dsh.plugin.json"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "deepseek",
+    "harness",
+    "dsh",
+    "dsh-plugin",
+    "sleep",
+    "nap",
+    "desktop-pet"
+  ],
+  "author": "奥奥",
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Emerson01073/dsh-deepsleep.git"
+  },
+  "homepage": "https://github.com/Emerson01073/dsh-deepsleep#readme",
+  "bugs": {
+    "url": "https://github.com/Emerson01073/dsh-deepsleep/issues"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "dsh-deepsleep",
+  "description": "独立的睡眠中枢（不强制依赖其他插件）：记录清醒/打盹/夜觉、自然醒、起床气、失眠与睡眠债。睡不睡、醒不醒由她自己决定；群聊不吵，私聊可叫；桌宠同步、feiyu-life、QQ 桥接都是可选配套，没有就自动降级。",
+  "version": "0.2.0",
+  "entry": {
+    "name": "dsh-deepsleep",
+    "inject": [
+      "tools"
+    ]
+  }
+}
